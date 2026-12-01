@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "adFreeTrialDays": 1,
+  "rewardedAdFreeHours": 2,
+  "interstitial": {
+    "enabled": true,
+    "firstSession": false,
+    "minMatches": 3,
+    "minMinutes": 5,
+    "maxPerDay": 6,
+    "skipAfterLosses": 2
+  },
+  "android": {
+    "minVersion": "1.0.0-1",
+    "latestVersion": "1.0.0-1",
+    "storeUrl": "",
+    "storeUrlProd": "",
+    "storeUrlDev": "",
+    "bannerUnit": "",
+    "interstitialUnit": "",
+    "rewardedUnit": ""
+  },
+  "ios": {
+    "minVersion": "1.0.0-1",
+    "latestVersion": "1.0.0-1",
+    "storeUrl": "",
+    "storeUrlProd": "",
+    "storeUrlDev": "",
+    "bannerUnit": "",
+    "interstitialUnit": "",
+    "rewardedUnit": ""
+  }
+}
