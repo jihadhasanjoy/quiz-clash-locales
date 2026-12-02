@@ -470,5 +470,15 @@
     "turn": "{{seconds}} s pro Zug",
     "letters": "{{min}}–{{max}} Buchstaben",
     "mistakes": "{{count}} Fehler erlaubt"
+  },
+  "update": {
+    "requiredTitle": "Update nötig",
+    "requiredBody": "Diese Version kann nicht mehr genutzt werden. Aktualisiere auf {{version}}, um weiterzuspielen.",
+    "availableTitle": "Version {{version}} ist da",
+    "availableBody": "Eine neue Version von Quiz Clash ist bereit, mit Korrekturen und Verbesserungen.",
+    "now": "Jetzt aktualisieren",
+    "later": "Später",
+    "notReady": "Das Update ist noch nicht bereit. Versuch es bald wieder.",
+    "failed": "Das Update ließ sich nicht öffnen. Versuch es erneut."
   }
 }

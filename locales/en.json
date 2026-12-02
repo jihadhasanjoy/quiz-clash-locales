@@ -470,5 +470,15 @@
     "turn": "{{seconds}} s a turn",
     "letters": "{{min}}–{{max}} letters",
     "mistakes": "{{count}} misses allowed"
+  },
+  "update": {
+    "requiredTitle": "Update needed",
+    "requiredBody": "This version can't be used any more. Update to {{version}} to keep playing.",
+    "availableTitle": "Version {{version}} is here",
+    "availableBody": "A new version of Quiz Clash is ready, with fixes and improvements.",
+    "now": "Update now",
+    "later": "Later",
+    "notReady": "The update isn't ready yet. Try again soon.",
+    "failed": "Couldn't open the update. Try again."
   }
 }
