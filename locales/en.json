@@ -480,5 +480,30 @@
     "later": "Later",
     "notReady": "The update isn't ready yet. Try again soon.",
     "failed": "Couldn't open the update. Try again."
+  },
+  "adFree": {
+    "section": "No ads",
+    "giftTitle_one": "{{count}} day without ads",
+    "giftTitle_other": "{{count}} days without ads",
+    "giftBody": "Welcome! No ads until {{date}}. Enjoy your duels.",
+    "giftVideo": "Want longer? Watch a short video for {{hours}} more hours without ads, any time from Profile.",
+    "start": "Let’s play",
+    "welcomeTitle": "Play {{hours}} hours without ads",
+    "welcomeBody": "Welcome! Watch one short video and play {{hours}} hours without ads.",
+    "offerTitle": "{{hours}} hours without ads",
+    "offerBody": "Watch a short video to hide ads for {{hours}} hours.",
+    "extendTitle": "Add {{hours}} more hours",
+    "extendBody": "Watch another short video for {{hours}} more hours without ads. Videos add up.",
+    "watch": "Watch video",
+    "notNow": "Not now",
+    "extended": "+{{hours}} hours added! No ads until {{date}}.",
+    "notFinished": "The video was closed early, so no hours were added.",
+    "unavailable": "No video right now. Try again later.",
+    "leftDays": "{{days}} d {{hours}} h without ads",
+    "leftHours": "{{hours}} h {{minutes}} min without ads",
+    "until": "Until {{date}}",
+    "add": "+{{hours}} h",
+    "offerHint": "Watch a short video",
+    "removeAds": "Remove ads for a while"
   }
 }

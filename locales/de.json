@@ -480,5 +480,30 @@
     "later": "Später",
     "notReady": "Das Update ist noch nicht bereit. Versuch es bald wieder.",
     "failed": "Das Update ließ sich nicht öffnen. Versuch es erneut."
+  },
+  "adFree": {
+    "section": "Ohne Werbung",
+    "giftTitle_one": "{{count}} Tag ohne Werbung",
+    "giftTitle_other": "{{count}} Tage ohne Werbung",
+    "giftBody": "Willkommen! Keine Werbung bis {{date}}. Viel Spaß beim Duellieren.",
+    "giftVideo": "Länger? Schau jederzeit im Profil ein kurzes Video für {{hours}} weitere Stunden ohne Werbung.",
+    "start": "Los geht’s",
+    "welcomeTitle": "{{hours}} Stunden ohne Werbung spielen",
+    "welcomeBody": "Willkommen! Schau ein kurzes Video und spiele {{hours}} Stunden ohne Werbung.",
+    "offerTitle": "{{hours}} Stunden ohne Werbung",
+    "offerBody": "Schau ein kurzes Video und blende Werbung für {{hours}} Stunden aus.",
+    "extendTitle": "{{hours}} Stunden mehr",
+    "extendBody": "Schau noch ein kurzes Video für {{hours}} weitere Stunden ohne Werbung. Videos zählen zusammen.",
+    "watch": "Video ansehen",
+    "notNow": "Nicht jetzt",
+    "extended": "+{{hours}} Stunden hinzugefügt! Keine Werbung bis {{date}}.",
+    "notFinished": "Das Video wurde zu früh geschlossen, es wurde keine Zeit hinzugefügt.",
+    "unavailable": "Gerade kein Video verfügbar. Versuch es später.",
+    "leftDays": "{{days}} T {{hours}} Std. ohne Werbung",
+    "leftHours": "{{hours}} Std. {{minutes}} Min. ohne Werbung",
+    "until": "Bis {{date}}",
+    "add": "+{{hours}} Std.",
+    "offerHint": "Schau ein kurzes Video",
+    "removeAds": "Werbung eine Weile entfernen"
   }
 }

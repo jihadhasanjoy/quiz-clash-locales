@@ -480,5 +480,30 @@
     "later": "Più tardi",
     "notReady": "L'aggiornamento non è ancora pronto. Riprova tra poco.",
     "failed": "Impossibile aprire l'aggiornamento. Riprova."
+  },
+  "adFree": {
+    "section": "Senza pubblicità",
+    "giftTitle_one": "{{count}} giorno senza pubblicità",
+    "giftTitle_other": "{{count}} giorni senza pubblicità",
+    "giftBody": "Benvenuto! Nessuna pubblicità fino a {{date}}. Buoni duelli.",
+    "giftVideo": "Vuoi di più? Guarda un breve video dal Profilo per altre {{hours}} ore senza pubblicità.",
+    "start": "Giochiamo",
+    "welcomeTitle": "Gioca {{hours}} ore senza pubblicità",
+    "welcomeBody": "Benvenuto! Guarda un breve video e gioca {{hours}} ore senza pubblicità.",
+    "offerTitle": "{{hours}} ore senza pubblicità",
+    "offerBody": "Guarda un breve video per nascondere la pubblicità per {{hours}} ore.",
+    "extendTitle": "Aggiungi altre {{hours}} ore",
+    "extendBody": "Guarda un altro breve video per altre {{hours}} ore senza pubblicità. I video si sommano.",
+    "watch": "Guarda il video",
+    "notNow": "Non ora",
+    "extended": "+{{hours}} ore aggiunte! Nessuna pubblicità fino a {{date}}.",
+    "notFinished": "Il video è stato chiuso prima, quindi non sono state aggiunte ore.",
+    "unavailable": "Nessun video al momento. Riprova più tardi.",
+    "leftDays": "{{days}} g {{hours}} h senza pubblicità",
+    "leftHours": "{{hours}} h {{minutes}} min senza pubblicità",
+    "until": "Fino a {{date}}",
+    "add": "+{{hours}} h",
+    "offerHint": "Guarda un breve video",
+    "removeAds": "Togli la pubblicità per un po’"
   }
 }
