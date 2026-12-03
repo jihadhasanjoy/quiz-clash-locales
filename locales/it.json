@@ -30,7 +30,19 @@
     "heroBody": "Indovina il suo segreto prima che lui indovini il tuo.",
     "quickPlay": "Gioco rapido",
     "play": "Gioca",
-    "pickDuel": "Scegli il tuo duello"
+    "pickDuel": "Scegli il tuo duello",
+    "board": {
+      "title": "Migliori giocatori",
+      "todayWinner": "Vincitore di oggi",
+      "todayPlayed": "Più partite oggi",
+      "allWinner": "Campione di sempre",
+      "you": "La tua giornata",
+      "empty": "Sii il primo!",
+      "wins_one": "{{count}} vittoria",
+      "wins_other": "{{count}} vittorie",
+      "played_one": "{{count}} partita",
+      "played_other": "{{count}} partite"
+    }
   },
   "profile": {
     "title": "Profilo",
@@ -467,7 +479,8 @@
     "notNow": "Non ora",
     "invite": "Invita",
     "pickTitle": "Invita {{name}} a…",
-    "sent": "Invito inviato a {{name}}"
+    "sent": "Invito inviato a {{name}}",
+    "declined": "{{name}} non può giocare ora"
   },
   "draw": {
     "title": "Chi inizia?",

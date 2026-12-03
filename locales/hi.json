@@ -30,7 +30,19 @@
     "heroBody": "वे आपका सीक्रेट बूझें, उससे पहले आप उनका बूझ लें।",
     "quickPlay": "झटपट खेलें",
     "play": "खेलें",
-    "pickDuel": "अपना मुकाबला चुनें"
+    "pickDuel": "अपना मुकाबला चुनें",
+    "board": {
+      "title": "टॉप खिलाड़ी",
+      "todayWinner": "आज के टॉप विजेता",
+      "todayPlayed": "आज सबसे ज़्यादा खेले",
+      "allWinner": "ऑल-टाइम चैंपियन",
+      "you": "आपका आज का दिन",
+      "empty": "पहले बनें!",
+      "wins_one": "{{count}} जीत",
+      "wins_other": "{{count}} जीत",
+      "played_one": "{{count}} मैच",
+      "played_other": "{{count}} मैच"
+    }
   },
   "profile": {
     "title": "प्रोफ़ाइल",
@@ -467,7 +479,8 @@
     "notNow": "अभी नहीं",
     "invite": "बुलाएँ",
     "pickTitle": "{{name}} को बुलाएँ…",
-    "sent": "{{name}} को न्योता भेजा गया"
+    "sent": "{{name}} को न्योता भेजा गया",
+    "declined": "{{name}} अभी नहीं खेल सकते"
   },
   "draw": {
     "title": "पहले कौन खेलेगा?",

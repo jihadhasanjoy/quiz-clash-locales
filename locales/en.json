@@ -30,7 +30,19 @@
     "heroBody": "Guess their secret before they guess yours.",
     "quickPlay": "Quick play",
     "play": "Play",
-    "pickDuel": "Pick your duel"
+    "pickDuel": "Pick your duel",
+    "board": {
+      "title": "Top players",
+      "todayWinner": "Today's top winner",
+      "todayPlayed": "Most played today",
+      "allWinner": "All-time champion",
+      "you": "Your day",
+      "empty": "Be the first!",
+      "wins_one": "{{count}} win",
+      "wins_other": "{{count}} wins",
+      "played_one": "{{count}} match",
+      "played_other": "{{count}} matches"
+    }
   },
   "profile": {
     "title": "Profile",
@@ -467,7 +479,8 @@
     "notNow": "Not now",
     "invite": "Invite",
     "pickTitle": "Invite {{name}} to…",
-    "sent": "Invitation sent to {{name}}"
+    "sent": "Invitation sent to {{name}}",
+    "declined": "{{name}} can't play right now"
   },
   "draw": {
     "title": "Who goes first?",

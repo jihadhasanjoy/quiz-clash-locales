@@ -30,7 +30,19 @@
     "heroBody": "ان سے پہلے ان کا راز بوجھ لیں۔",
     "quickPlay": "فوری کھیل",
     "play": "کھیلیں",
-    "pickDuel": "اپنا مقابلہ چنیں"
+    "pickDuel": "اپنا مقابلہ چنیں",
+    "board": {
+      "title": "ٹاپ کھلاڑی",
+      "todayWinner": "آج کے ٹاپ فاتح",
+      "todayPlayed": "آج سب سے زیادہ کھیلے",
+      "allWinner": "آل ٹائم چیمپئن",
+      "you": "آپ کا آج کا دن",
+      "empty": "پہلے بنیں!",
+      "wins_one": "{{count}} جیت",
+      "wins_other": "{{count}} جیتیں",
+      "played_one": "{{count}} میچ",
+      "played_other": "{{count}} میچ"
+    }
   },
   "profile": {
     "title": "پروفائل",
@@ -467,7 +479,8 @@
     "notNow": "ابھی نہیں",
     "invite": "دعوت دیں",
     "pickTitle": "{{name}} کو دعوت دیں…",
-    "sent": "{{name}} کو دعوت بھیج دی"
+    "sent": "{{name}} کو دعوت بھیج دی",
+    "declined": "{{name}} ابھی نہیں کھیل سکتے"
   },
   "draw": {
     "title": "پہلے کون؟",

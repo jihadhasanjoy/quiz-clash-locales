@@ -30,7 +30,19 @@
     "heroBody": "Errate sein Geheimnis, bevor er deins errät.",
     "quickPlay": "Schnell spielen",
     "play": "Spielen",
-    "pickDuel": "Wähle dein Duell"
+    "pickDuel": "Wähle dein Duell",
+    "board": {
+      "title": "Top-Spieler",
+      "todayWinner": "Heutiger Top-Sieger",
+      "todayPlayed": "Heute am meisten gespielt",
+      "allWinner": "Champion aller Zeiten",
+      "you": "Dein Tag",
+      "empty": "Sei der Erste!",
+      "wins_one": "{{count}} Sieg",
+      "wins_other": "{{count}} Siege",
+      "played_one": "{{count}} Spiel",
+      "played_other": "{{count}} Spiele"
+    }
   },
   "profile": {
     "title": "Profil",
@@ -467,7 +479,8 @@
     "notNow": "Nicht jetzt",
     "invite": "Einladen",
     "pickTitle": "{{name}} einladen zu…",
-    "sent": "Einladung an {{name}} gesendet"
+    "sent": "Einladung an {{name}} gesendet",
+    "declined": "{{name}} kann gerade nicht spielen"
   },
   "draw": {
     "title": "Wer fängt an?",
