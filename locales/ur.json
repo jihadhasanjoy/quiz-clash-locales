@@ -29,7 +29,8 @@
     "heroTitle": "حریف کو مات دیں",
     "heroBody": "ان سے پہلے ان کا راز بوجھ لیں۔",
     "quickPlay": "فوری کھیل",
-    "play": "کھیلیں"
+    "play": "کھیلیں",
+    "pickDuel": "اپنا مقابلہ چنیں"
   },
   "profile": {
     "title": "پروفائل",
@@ -144,6 +145,8 @@
   "number": {
     "range": "ممکن: {{low}} سے {{high}}",
     "typeGuess": "اندازہ لکھیں",
+    "turns_one": "{{count}} چال",
+    "turns_other": "{{count}} چالیں",
     "typeSecret": "اپنا خفیہ نمبر لکھیں",
     "firstHint": "{{min}} سے {{max}} تک کوئی نمبر بوجھیں",
     "clue": {
@@ -235,7 +238,9 @@
     "letters_other": "{{count}} حروف",
     "misses": "لفظ میں نہیں: {{letters}}",
     "firstHint": "اندازے کے لیے حرف دبائیں",
-    "typeSecret": "اپنا خفیہ لفظ لکھیں"
+    "typeSecret": "اپنا خفیہ لفظ لکھیں",
+    "mistakes": "غلطیاں {{used}}/{{max}}",
+    "figure": "جواہر کی شکل: {{max}} میں سے {{used}} ٹکڑے لگے"
   },
   "onboarding": {
     "welcome": "Quiz Clash میں خوش آمدید",

@@ -29,7 +29,8 @@
     "heroTitle": "Batti in astuzia il tuo rivale",
     "heroBody": "Indovina il suo segreto prima che lui indovini il tuo.",
     "quickPlay": "Gioco rapido",
-    "play": "Gioca"
+    "play": "Gioca",
+    "pickDuel": "Scegli il tuo duello"
   },
   "profile": {
     "title": "Profilo",
@@ -144,6 +145,8 @@
   "number": {
     "range": "Possibile: da {{low}} a {{high}}",
     "typeGuess": "Scrivi un tentativo",
+    "turns_one": "{{count}} turno",
+    "turns_other": "{{count}} turni",
     "typeSecret": "Scrivi il tuo numero segreto",
     "firstHint": "Indovina un numero da {{min}} a {{max}}",
     "clue": {
@@ -235,7 +238,9 @@
     "letters_other": "{{count}} lettere",
     "misses": "Non nella parola: {{letters}}",
     "firstHint": "Tocca una lettera per provarla",
-    "typeSecret": "Scrivi la tua parola segreta"
+    "typeSecret": "Scrivi la tua parola segreta",
+    "mistakes": "{{used}}/{{max}} errori",
+    "figure": "Figura di gemme: {{used}} pezzi su {{max}}"
   },
   "onboarding": {
     "welcome": "Benvenuto in Quiz Clash",

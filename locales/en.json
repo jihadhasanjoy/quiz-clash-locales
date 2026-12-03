@@ -29,7 +29,8 @@
     "heroTitle": "Outsmart your rival",
     "heroBody": "Guess their secret before they guess yours.",
     "quickPlay": "Quick play",
-    "play": "Play"
+    "play": "Play",
+    "pickDuel": "Pick your duel"
   },
   "profile": {
     "title": "Profile",
@@ -144,6 +145,8 @@
   "number": {
     "range": "Possible: {{low}} to {{high}}",
     "typeGuess": "Type a guess",
+    "turns_one": "{{count}} turn",
+    "turns_other": "{{count}} turns",
     "typeSecret": "Type your secret number",
     "firstHint": "Guess a number from {{min}} to {{max}}",
     "clue": {
@@ -235,7 +238,9 @@
     "letters_other": "{{count}} letters",
     "misses": "Not in the word: {{letters}}",
     "firstHint": "Tap a letter to guess",
-    "typeSecret": "Type your secret word"
+    "typeSecret": "Type your secret word",
+    "mistakes": "{{used}}/{{max}} mistakes",
+    "figure": "Gem figure: {{used}} of {{max}} pieces placed"
   },
   "onboarding": {
     "welcome": "Welcome to Quiz Clash",

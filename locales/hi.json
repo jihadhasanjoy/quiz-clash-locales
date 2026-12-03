@@ -29,7 +29,8 @@
     "heroTitle": "विरोधी को मात दें",
     "heroBody": "वे आपका सीक्रेट बूझें, उससे पहले आप उनका बूझ लें।",
     "quickPlay": "झटपट खेलें",
-    "play": "खेलें"
+    "play": "खेलें",
+    "pickDuel": "अपना मुकाबला चुनें"
   },
   "profile": {
     "title": "प्रोफ़ाइल",
@@ -144,6 +145,8 @@
   "number": {
     "range": "संभव: {{low}} से {{high}}",
     "typeGuess": "अनुमान लिखें",
+    "turns_one": "{{count}} चाल",
+    "turns_other": "{{count}} चालें",
     "typeSecret": "अपना सीक्रेट नंबर लिखें",
     "firstHint": "{{min}} से {{max}} के बीच कोई नंबर बूझें",
     "clue": {
@@ -235,7 +238,9 @@
     "letters_other": "{{count}} अक्षर",
     "misses": "शब्द में नहीं: {{letters}}",
     "firstHint": "बूझने के लिए कोई अक्षर दबाएँ",
-    "typeSecret": "अपना सीक्रेट शब्द लिखें"
+    "typeSecret": "अपना सीक्रेट शब्द लिखें",
+    "mistakes": "गलतियाँ {{used}}/{{max}}",
+    "figure": "रत्न-आकृति: {{max}} में से {{used}} टुकड़े लगे"
   },
   "onboarding": {
     "welcome": "Quiz Clash में स्वागत है",

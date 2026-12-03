@@ -1,39 +1,39 @@
 {
   "schemaVersion": 1,
-  "version": 3,
-  "updatedAt": "2026-12-02T04:36:11.617Z",
+  "version": 4,
+  "updatedAt": "2026-12-03T02:47:21.811Z",
   "languages": "languages.json",
   "languagesSha256": "82edf76ab8a9aff265287bb83a6afce3c90d4c2a48c2b1483ea9f1740ccfc6b2",
   "locales": {
     "en": {
       "file": "locales/en.json",
-      "sha256": "bfadac70ac57f20795fc9caf17ee1adc544fe18eaca5d6499a699c33404fdfbf",
-      "keys": 413
+      "sha256": "7137977ca47b7af6ccc8250cfcf18edaa40c4fcbae679ee3273948ac57dd9dd7",
+      "keys": 418
     },
     "bn": {
       "file": "locales/bn.json",
-      "sha256": "a3541f9e6238041c0f5829ac90bfb5842d4140ee7f445c1f18cf0725fdebd711",
-      "keys": 413
+      "sha256": "11e7b246fcbf2ab9f0b37621f3ee60f2053c59f52eacd061d3e52abf10073de1",
+      "keys": 418
     },
     "hi": {
       "file": "locales/hi.json",
-      "sha256": "d73e2e8e8a68454cd1030d922322df1403a82fbeb007100ccddc4614e4edc56a",
-      "keys": 413
+      "sha256": "4f5dff881c0f2ca21d389347b1b6855d2242a5bdf267e6bdd11b6ad961de3c78",
+      "keys": 418
     },
     "ur": {
       "file": "locales/ur.json",
-      "sha256": "c6dd76bc97987c48a282fe7bc4624cb16f45847c75736a438aea344253c7c567",
-      "keys": 413
+      "sha256": "89c70d57e7a6da5de104b00464df2b76c871bee2ebbfc44dc84212f63e38892f",
+      "keys": 418
     },
     "de": {
       "file": "locales/de.json",
-      "sha256": "f5a70bb6ae720f4af0d86afba425c9edaf31e9a8001c127a272de1d58d701fa5",
-      "keys": 413
+      "sha256": "be5ce685babfe04309a8efc74b705f17ec5b4818c36d74d8da7556554f6f51c4",
+      "keys": 418
     },
     "it": {
       "file": "locales/it.json",
-      "sha256": "f3e4ddad64fda579aa44bdef85e8818bce5d4acfb9da8f12b8066a24fedceb20",
-      "keys": 413
+      "sha256": "3ea43733c86a21768492d178cf3907f7cf05e01d9df5e8beaa58510e1870a5bd",
+      "keys": 418
     }
   }
 }

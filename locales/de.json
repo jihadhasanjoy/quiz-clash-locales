@@ -29,7 +29,8 @@
     "heroTitle": "Überliste deinen Gegner",
     "heroBody": "Errate sein Geheimnis, bevor er deins errät.",
     "quickPlay": "Schnell spielen",
-    "play": "Spielen"
+    "play": "Spielen",
+    "pickDuel": "Wähle dein Duell"
   },
   "profile": {
     "title": "Profil",
@@ -144,6 +145,8 @@
   "number": {
     "range": "Möglich: {{low}} bis {{high}}",
     "typeGuess": "Gib einen Tipp ein",
+    "turns_one": "{{count}} Zug",
+    "turns_other": "{{count}} Züge",
     "typeSecret": "Gib deine Geheimzahl ein",
     "firstHint": "Rate eine Zahl von {{min}} bis {{max}}",
     "clue": {
@@ -235,7 +238,9 @@
     "letters_other": "{{count}} Buchstaben",
     "misses": "Nicht im Wort: {{letters}}",
     "firstHint": "Tippe auf einen Buchstaben zum Raten",
-    "typeSecret": "Gib dein Geheimwort ein"
+    "typeSecret": "Gib dein Geheimwort ein",
+    "mistakes": "{{used}}/{{max}} Fehler",
+    "figure": "Edelsteinfigur: {{used}} von {{max}} Teilen gesetzt"
   },
   "onboarding": {
     "welcome": "Willkommen bei Quiz Clash",
