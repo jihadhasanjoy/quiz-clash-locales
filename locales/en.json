@@ -41,7 +41,13 @@
       "wins_one": "{{count}} win",
       "wins_other": "{{count}} wins",
       "played_one": "{{count}} match",
-      "played_other": "{{count}} matches"
+      "played_other": "{{count}} matches",
+      "aiTitle": "Best against the AI",
+      "todayAi": "Today's AI champion",
+      "allAi": "All-time AI champion",
+      "youAi": "Your AI wins today",
+      "aiWins_one": "{{count}} win vs AI",
+      "aiWins_other": "{{count}} wins vs AI"
     }
   },
   "profile": {

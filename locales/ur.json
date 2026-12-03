@@ -41,7 +41,13 @@
       "wins_one": "{{count}} جیت",
       "wins_other": "{{count}} جیتیں",
       "played_one": "{{count}} میچ",
-      "played_other": "{{count}} میچ"
+      "played_other": "{{count}} میچ",
+      "aiTitle": "AI کے خلاف بہترین",
+      "todayAi": "آج کے AI چیمپئن",
+      "allAi": "آل ٹائم AI چیمپئن",
+      "youAi": "آج AI کے خلاف آپ کی جیتیں",
+      "aiWins_one": "AI کے خلاف {{count}} جیت",
+      "aiWins_other": "AI کے خلاف {{count}} جیتیں"
     }
   },
   "profile": {

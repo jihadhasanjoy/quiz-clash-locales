@@ -41,7 +41,13 @@
       "wins_one": "{{count}} vittoria",
       "wins_other": "{{count}} vittorie",
       "played_one": "{{count}} partita",
-      "played_other": "{{count}} partite"
+      "played_other": "{{count}} partite",
+      "aiTitle": "I migliori contro l'IA",
+      "todayAi": "Campione IA di oggi",
+      "allAi": "Campione IA di sempre",
+      "youAi": "Le tue vittorie contro l'IA oggi",
+      "aiWins_one": "{{count}} vittoria contro l'IA",
+      "aiWins_other": "{{count}} vittorie contro l'IA"
     }
   },
   "profile": {

@@ -41,7 +41,13 @@
       "wins_one": "{{count}}টি জয়",
       "wins_other": "{{count}}টি জয়",
       "played_one": "{{count}}টি ম্যাচ",
-      "played_other": "{{count}}টি ম্যাচ"
+      "played_other": "{{count}}টি ম্যাচ",
+      "aiTitle": "AI-এর বিপক্ষে সেরা",
+      "todayAi": "আজকের AI চ্যাম্পিয়ন",
+      "allAi": "সর্বকালের AI চ্যাম্পিয়ন",
+      "youAi": "আজ AI-এর বিপক্ষে আপনার জয়",
+      "aiWins_one": "AI-এর বিপক্ষে {{count}}টি জয়",
+      "aiWins_other": "AI-এর বিপক্ষে {{count}}টি জয়"
     }
   },
   "profile": {

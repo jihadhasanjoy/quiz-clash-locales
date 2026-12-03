@@ -41,7 +41,13 @@
       "wins_one": "{{count}} Sieg",
       "wins_other": "{{count}} Siege",
       "played_one": "{{count}} Spiel",
-      "played_other": "{{count}} Spiele"
+      "played_other": "{{count}} Spiele",
+      "aiTitle": "Die Besten gegen die KI",
+      "todayAi": "KI-Champion von heute",
+      "allAi": "KI-Champion aller Zeiten",
+      "youAi": "Deine KI-Siege heute",
+      "aiWins_one": "{{count}} Sieg gegen die KI",
+      "aiWins_other": "{{count}} Siege gegen die KI"
     }
   },
   "profile": {
