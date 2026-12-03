@@ -40,7 +40,7 @@
     "themeSystem": "سسٹم",
     "themeLight": "روشن",
     "themeDark": "تاریک",
-    "themeArcade": "آرکیڈ",
+    "themeArcade": "بلاسم",
     "languageSystem": "فون کی زبان",
     "practiceStats": "مشق کے اعداد و شمار",
     "played": "کھیلے",
@@ -153,7 +153,8 @@
       "TOO_LOW": "{{value}} بہت کم ہے، اوپر جائیں",
       "TOO_HIGH": "{{value}} بہت زیادہ ہے، نیچے جائیں",
       "CORRECT": "{{value}} درست ہے!"
-    }
+    },
+    "myGuesses": "آپ کے اندازے"
   },
   "secret": {
     "forPlayer": "{{name}}، اپنا راز چنیں",
@@ -410,7 +411,12 @@
     "qrInvalid": "یہ Quiz Clash کا دوست کوڈ نہیں۔",
     "scanHint": "دوست کے Quiz Clash QR کوڈ کی طرف کیمرہ کریں",
     "cameraDenied": "دوست کا QR کوڈ اسکین کرنے کے لیے کیمرے کی اجازت دیں۔",
-    "openSettings": "ترتیبات کھولیں"
+    "openSettings": "ترتیبات کھولیں",
+    "record": "آپ بمقابلہ {{name}}",
+    "noMatches": "ابھی تک کوئی آن لائن میچ نہیں",
+    "noMatchesBody": "{{name}} کو مقابلے کی دعوت دیں۔ اب سے کھیلے گئے میچ یہاں گنے جائیں گے۔",
+    "recent": "حالیہ میچ",
+    "requestBody": "آپ کا دوست بننا چاہتا ہے"
   },
   "account": {
     "title": "اکاؤنٹ",

@@ -40,7 +40,7 @@
     "themeSystem": "System",
     "themeLight": "Light",
     "themeDark": "Dark",
-    "themeArcade": "Arcade",
+    "themeArcade": "Blossom",
     "languageSystem": "Phone language",
     "practiceStats": "Practice stats",
     "played": "Played",
@@ -153,7 +153,8 @@
       "TOO_LOW": "{{value}} is too low, go higher",
       "TOO_HIGH": "{{value}} is too high, go lower",
       "CORRECT": "{{value}} is correct!"
-    }
+    },
+    "myGuesses": "Your guesses"
   },
   "secret": {
     "forPlayer": "{{name}}, choose your secret",
@@ -410,7 +411,12 @@
     "qrInvalid": "That's not a Quiz Clash friend code.",
     "scanHint": "Point at a friend's Quiz Clash QR code",
     "cameraDenied": "Allow the camera to scan a friend's QR code.",
-    "openSettings": "Open settings"
+    "openSettings": "Open settings",
+    "record": "You vs {{name}}",
+    "noMatches": "No online matches yet",
+    "noMatchesBody": "Invite {{name}} to a duel. Matches you play from now on are counted here.",
+    "recent": "Recent matches",
+    "requestBody": "Wants to be your friend"
   },
   "account": {
     "title": "Account",

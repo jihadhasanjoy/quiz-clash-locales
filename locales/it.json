@@ -40,7 +40,7 @@
     "themeSystem": "Sistema",
     "themeLight": "Chiaro",
     "themeDark": "Scuro",
-    "themeArcade": "Arcade",
+    "themeArcade": "Blossom",
     "languageSystem": "Lingua del telefono",
     "practiceStats": "Statistiche allenamento",
     "played": "Giocate",
@@ -153,7 +153,8 @@
       "TOO_LOW": "{{value}} è troppo basso, sali",
       "TOO_HIGH": "{{value}} è troppo alto, scendi",
       "CORRECT": "{{value}} è giusto!"
-    }
+    },
+    "myGuesses": "I tuoi tentativi"
   },
   "secret": {
     "forPlayer": "{{name}}, scegli il tuo segreto",
@@ -410,7 +411,12 @@
     "qrInvalid": "Non è un codice amico di Quiz Clash.",
     "scanHint": "Inquadra il codice QR Quiz Clash di un amico",
     "cameraDenied": "Consenti l'accesso alla fotocamera per scansionare il codice QR di un amico.",
-    "openSettings": "Apri impostazioni"
+    "openSettings": "Apri impostazioni",
+    "record": "Tu contro {{name}}",
+    "noMatches": "Ancora nessuna partita online",
+    "noMatchesBody": "Invita {{name}} a un duello. Le partite da ora in poi vengono contate qui.",
+    "recent": "Partite recenti",
+    "requestBody": "Vuole diventare tuo amico"
   },
   "account": {
     "title": "Account",

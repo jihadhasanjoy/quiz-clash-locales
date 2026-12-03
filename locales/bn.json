@@ -40,7 +40,7 @@
     "themeSystem": "সিস্টেম",
     "themeLight": "লাইট",
     "themeDark": "ডার্ক",
-    "themeArcade": "আর্কেড",
+    "themeArcade": "ব্লসম",
     "languageSystem": "ফোনের ভাষা",
     "practiceStats": "অনুশীলনের পরিসংখ্যান",
     "played": "খেলেছেন",
@@ -153,7 +153,8 @@
       "TOO_LOW": "{{value}} খুব ছোট, বড় সংখ্যা বলুন",
       "TOO_HIGH": "{{value}} খুব বড়, ছোট সংখ্যা বলুন",
       "CORRECT": "{{value}} সঠিক!"
-    }
+    },
+    "myGuesses": "আপনার অনুমান"
   },
   "secret": {
     "forPlayer": "{{name}}, আপনার গোপন উত্তর বেছে নিন",
@@ -410,7 +411,12 @@
     "qrInvalid": "এটি Quiz Clash-এর ফ্রেন্ড কোড নয়।",
     "scanHint": "বন্ধুর Quiz Clash QR কোডের দিকে ক্যামেরা ধরুন",
     "cameraDenied": "বন্ধুর QR কোড স্ক্যান করতে ক্যামেরার অনুমতি দিন।",
-    "openSettings": "সেটিংস খুলুন"
+    "openSettings": "সেটিংস খুলুন",
+    "record": "আপনি বনাম {{name}}",
+    "noMatches": "এখনও কোনো অনলাইন ম্যাচ নেই",
+    "noMatchesBody": "{{name}}-কে একটি লড়াইয়ে আমন্ত্রণ জানান। এখন থেকে খেলা ম্যাচগুলো এখানে গোনা হবে।",
+    "recent": "সাম্প্রতিক ম্যাচ",
+    "requestBody": "আপনার বন্ধু হতে চায়"
   },
   "account": {
     "title": "অ্যাকাউন্ট",

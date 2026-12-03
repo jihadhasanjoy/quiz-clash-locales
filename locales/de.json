@@ -40,7 +40,7 @@
     "themeSystem": "System",
     "themeLight": "Hell",
     "themeDark": "Dunkel",
-    "themeArcade": "Arcade",
+    "themeArcade": "Blossom",
     "languageSystem": "Handysprache",
     "practiceStats": "Übungsstatistik",
     "played": "Gespielt",
@@ -153,7 +153,8 @@
       "TOO_LOW": "{{value}} ist zu niedrig, geh höher",
       "TOO_HIGH": "{{value}} ist zu hoch, geh tiefer",
       "CORRECT": "{{value}} ist richtig!"
-    }
+    },
+    "myGuesses": "Deine Tipps"
   },
   "secret": {
     "forPlayer": "{{name}}, wähle dein Geheimnis",
@@ -410,7 +411,12 @@
     "qrInvalid": "Das ist kein Quiz Clash-Freundescode.",
     "scanHint": "Richte die Kamera auf den Quiz Clash-QR-Code eines Freundes",
     "cameraDenied": "Erlaube die Kamera, um den QR-Code eines Freundes zu scannen.",
-    "openSettings": "Einstellungen öffnen"
+    "openSettings": "Einstellungen öffnen",
+    "record": "Du gegen {{name}}",
+    "noMatches": "Noch keine Online-Spiele",
+    "noMatchesBody": "Lade {{name}} zu einem Duell ein. Spiele ab jetzt werden hier gezählt.",
+    "recent": "Letzte Spiele",
+    "requestBody": "Möchte mit dir befreundet sein"
   },
   "account": {
     "title": "Konto",

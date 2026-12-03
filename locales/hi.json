@@ -40,7 +40,7 @@
     "themeSystem": "सिस्टम",
     "themeLight": "लाइट",
     "themeDark": "डार्क",
-    "themeArcade": "आर्केड",
+    "themeArcade": "ब्लॉसम",
     "languageSystem": "फ़ोन की भाषा",
     "practiceStats": "प्रैक्टिस आँकड़े",
     "played": "खेले",
@@ -153,7 +153,8 @@
       "TOO_LOW": "{{value}} बहुत छोटा है, बड़ा बूझें",
       "TOO_HIGH": "{{value}} बहुत बड़ा है, छोटा बूझें",
       "CORRECT": "{{value}} सही है!"
-    }
+    },
+    "myGuesses": "आपके अनुमान"
   },
   "secret": {
     "forPlayer": "{{name}}, अपना सीक्रेट चुनें",
@@ -410,7 +411,12 @@
     "qrInvalid": "यह Quiz Clash फ़्रेंड कोड नहीं है।",
     "scanHint": "दोस्त के Quiz Clash QR कोड की ओर कैमरा करें",
     "cameraDenied": "दोस्त का QR कोड स्कैन करने के लिए कैमरे की अनुमति दें।",
-    "openSettings": "सेटिंग्स खोलें"
+    "openSettings": "सेटिंग्स खोलें",
+    "record": "आप बनाम {{name}}",
+    "noMatches": "अभी तक कोई ऑनलाइन मैच नहीं",
+    "noMatchesBody": "{{name}} को मुकाबले के लिए बुलाएँ। अब से खेले गए मैच यहाँ गिने जाएँगे।",
+    "recent": "हाल के मैच",
+    "requestBody": "आपका दोस्त बनना चाहता है"
   },
   "account": {
     "title": "अकाउंट",
