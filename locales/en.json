@@ -381,7 +381,10 @@
     "cancel": "Cancel",
     "aiIn": "Nobody yet? You'll play the AI in {{seconds}} s.",
     "playAiNow": "Play the AI now",
-    "rowBodyFree": "Play a random player online (unrated)"
+    "rowBodyFree": "Play a random player online (unrated)",
+    "waitMore": "+{{seconds}} s",
+    "waitPerson": "Wait for a person",
+    "waitingPerson": "Waiting for a person · {{seconds}} s"
   },
   "leaderboard": {
     "mode": "Game",

@@ -381,7 +381,10 @@
     "cancel": "Abbrechen",
     "aiIn": "Noch niemand? In {{seconds}} s spielst du gegen die AI.",
     "playAiNow": "Jetzt gegen AI",
-    "rowBodyFree": "Spiel online gegen zufällige Gegner (ohne Wertung)"
+    "rowBodyFree": "Spiel online gegen zufällige Gegner (ohne Wertung)",
+    "waitMore": "+{{seconds}} s",
+    "waitPerson": "Auf Menschen warten",
+    "waitingPerson": "Warte auf einen Menschen · {{seconds}} s"
   },
   "leaderboard": {
     "mode": "Spiel",

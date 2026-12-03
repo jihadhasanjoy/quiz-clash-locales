@@ -381,7 +381,10 @@
     "cancel": "Annulla",
     "aiIn": "Ancora nessuno? Giocherai contro l'AI tra {{seconds}} s.",
     "playAiNow": "Gioca ora vs AI",
-    "rowBodyFree": "Gioca con un giocatore a caso online (senza punteggio)"
+    "rowBodyFree": "Gioca con un giocatore a caso online (senza punteggio)",
+    "waitMore": "+{{seconds}} s",
+    "waitPerson": "Aspetta una persona",
+    "waitingPerson": "In attesa di una persona · {{seconds}} s"
   },
   "leaderboard": {
     "mode": "Gioco",
