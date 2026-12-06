@@ -158,7 +158,10 @@
     "opponentPicks": "आपके सीक्रेट पर {{name}} के अनुमान",
     "vsAi": "AI से खेलें",
     "easy": "आसान",
-    "medium": "मध्यम"
+    "medium": "मध्यम",
+    "react": "प्रतिक्रिया भेजें",
+    "reacted": "{{name}} ने प्रतिक्रिया दी {{emoji}}",
+    "reactedBy": "{{name}} ने प्रतिक्रिया दी"
   },
   "number": {
     "range": "संभव: {{low}} से {{high}}",

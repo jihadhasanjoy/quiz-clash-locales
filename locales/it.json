@@ -158,7 +158,10 @@
     "opponentPicks": "Tentativi di {{name}} sul tuo segreto",
     "vsAi": "Gioca vs AI",
     "easy": "Facile",
-    "medium": "Media"
+    "medium": "Media",
+    "react": "Invia una reazione",
+    "reacted": "{{name}} ha reagito con {{emoji}}",
+    "reactedBy": "{{name}} ha reagito"
   },
   "number": {
     "range": "Possibile: da {{low}} a {{high}}",

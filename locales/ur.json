@@ -158,7 +158,10 @@
     "opponentPicks": "آپ کے راز پر {{name}} کے انتخاب",
     "vsAi": "AI سے کھیلیں",
     "easy": "آسان",
-    "medium": "درمیانہ"
+    "medium": "درمیانہ",
+    "react": "ردِعمل بھیجیں",
+    "reacted": "{{name}} نے ردِعمل دیا {{emoji}}",
+    "reactedBy": "{{name}} نے ردِعمل دیا"
   },
   "number": {
     "range": "ممکن: {{low}} سے {{high}}",

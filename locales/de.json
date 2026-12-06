@@ -158,7 +158,10 @@
     "opponentPicks": "Tipps von {{name}} auf dein Geheimnis",
     "vsAi": "Gegen AI",
     "easy": "Leicht",
-    "medium": "Mittel"
+    "medium": "Mittel",
+    "react": "Reaktion senden",
+    "reacted": "{{name}} hat mit {{emoji}} reagiert",
+    "reactedBy": "{{name}} hat reagiert"
   },
   "number": {
     "range": "Möglich: {{low}} bis {{high}}",

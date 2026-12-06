@@ -158,7 +158,10 @@
     "opponentPicks": "{{name}}'s picks on your secret",
     "vsAi": "Play vs AI",
     "easy": "Easy",
-    "medium": "Medium"
+    "medium": "Medium",
+    "react": "Send a reaction",
+    "reacted": "{{name}} reacted {{emoji}}",
+    "reactedBy": "{{name}} reacted"
   },
   "number": {
     "range": "Possible: {{low}} to {{high}}",
