@@ -298,10 +298,12 @@
       "TOO_SHORT": "Use at least 3 characters.",
       "TOO_LONG": "Use at most 16 characters.",
       "CHARACTERS": "Use letters, numbers, spaces or _ only.",
-      "BLOCKED": "Please choose a different name."
+      "BLOCKED": "Please choose a different name.",
+      "TAKEN": "Someone already has that name."
     },
     "playedBefore": "Played before? Sign in to get your profile back (optional).",
-    "signedInNew": "Signed in. Now choose your name."
+    "signedInNew": "Signed in. Now choose your name.",
+    "nameTry": "Free names like it:"
   },
   "howto": {
     "practice": "Play a practice match",

@@ -298,10 +298,12 @@
       "TOO_SHORT": "Nimm mindestens 3 Zeichen.",
       "TOO_LONG": "Nimm höchstens 16 Zeichen.",
       "CHARACTERS": "Nur Buchstaben, Zahlen, Leerzeichen oder _.",
-      "BLOCKED": "Bitte wähle einen anderen Namen."
+      "BLOCKED": "Bitte wähle einen anderen Namen.",
+      "TAKEN": "Diesen Namen hat schon jemand."
     },
     "playedBefore": "Schon mal gespielt? Melde dich an, um dein Profil zurückzuholen (optional).",
-    "signedInNew": "Angemeldet. Wähle jetzt deinen Namen."
+    "signedInNew": "Angemeldet. Wähle jetzt deinen Namen.",
+    "nameTry": "Freie Namen wie dieser:"
   },
   "howto": {
     "practice": "Übungsmatch spielen",
