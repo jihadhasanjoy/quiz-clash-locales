@@ -47,7 +47,25 @@
       "allAi": "آل ٹائم AI چیمپئن",
       "youAi": "آج AI کے خلاف آپ کی جیتیں",
       "aiWins_one": "AI کے خلاف {{count}} جیت",
-      "aiWins_other": "AI کے خلاف {{count}} جیتیں"
+      "aiWins_other": "AI کے خلاف {{count}} جیتیں",
+      "everyone": "سب",
+      "vsAi": "AI کے خلاف"
+    },
+    "wins": {
+      "title": "حالیہ جیت",
+      "empty": "آج ابھی تک کوئی نہیں جیتا۔ پہلے بنیں!",
+      "beat": "نے {{opponent}} کو ہرایا 🎉",
+      "beatAi": "نے AI کو ہرایا 🎉",
+      "justNow": "ابھی ابھی",
+      "minutes_one": "{{count}} منٹ پہلے",
+      "minutes_other": "{{count}} منٹ پہلے",
+      "hours_one": "{{count}} گھنٹہ پہلے",
+      "hours_other": "{{count}} گھنٹے پہلے",
+      "firstPick": "پہلی کوشش میں! ⚡",
+      "picks_one": "{{count}} کوشش میں",
+      "picks_other": "{{count}} کوششوں میں",
+      "pause": "حالیہ جیت روکیں",
+      "resume": "حالیہ جیت چلائیں"
     }
   },
   "profile": {

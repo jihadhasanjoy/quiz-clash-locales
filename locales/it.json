@@ -47,7 +47,25 @@
       "allAi": "Campione IA di sempre",
       "youAi": "Le tue vittorie contro l'IA oggi",
       "aiWins_one": "{{count}} vittoria contro l'IA",
-      "aiWins_other": "{{count}} vittorie contro l'IA"
+      "aiWins_other": "{{count}} vittorie contro l'IA",
+      "everyone": "Tutti",
+      "vsAi": "contro l'IA"
+    },
+    "wins": {
+      "title": "Vittorie recenti",
+      "empty": "Ancora nessuna vittoria oggi. Sii il primo!",
+      "beat": "ha battuto {{opponent}} 🎉",
+      "beatAi": "ha battuto l'IA 🎉",
+      "justNow": "proprio ora",
+      "minutes_one": "{{count}} min fa",
+      "minutes_other": "{{count}} min fa",
+      "hours_one": "{{count}} ora fa",
+      "hours_other": "{{count}} ore fa",
+      "firstPick": "Al primo colpo! ⚡",
+      "picks_one": "in {{count}} tentativo",
+      "picks_other": "in {{count}} tentativi",
+      "pause": "Metti in pausa le vittorie",
+      "resume": "Riproduci le vittorie"
     }
   },
   "profile": {

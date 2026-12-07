@@ -47,7 +47,25 @@
       "allAi": "KI-Champion aller Zeiten",
       "youAi": "Deine KI-Siege heute",
       "aiWins_one": "{{count}} Sieg gegen die KI",
-      "aiWins_other": "{{count}} Siege gegen die KI"
+      "aiWins_other": "{{count}} Siege gegen die KI",
+      "everyone": "Alle",
+      "vsAi": "gegen KI"
+    },
+    "wins": {
+      "title": "Neueste Siege",
+      "empty": "Heute noch kein Sieg. Sei der Erste!",
+      "beat": "hat {{opponent}} besiegt 🎉",
+      "beatAi": "hat die KI besiegt 🎉",
+      "justNow": "gerade eben",
+      "minutes_one": "vor {{count}} Min.",
+      "minutes_other": "vor {{count}} Min.",
+      "hours_one": "vor {{count}} Stunde",
+      "hours_other": "vor {{count}} Stunden",
+      "firstPick": "Erster Versuch! ⚡",
+      "picks_one": "in {{count}} Versuch",
+      "picks_other": "in {{count}} Versuchen",
+      "pause": "Neueste Siege anhalten",
+      "resume": "Neueste Siege abspielen"
     }
   },
   "profile": {

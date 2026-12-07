@@ -47,7 +47,25 @@
       "allAi": "All-time AI champion",
       "youAi": "Your AI wins today",
       "aiWins_one": "{{count}} win vs AI",
-      "aiWins_other": "{{count}} wins vs AI"
+      "aiWins_other": "{{count}} wins vs AI",
+      "everyone": "Everyone",
+      "vsAi": "vs AI"
+    },
+    "wins": {
+      "title": "Recent wins",
+      "empty": "No wins yet today. Be the first!",
+      "beat": "beat {{opponent}} 🎉",
+      "beatAi": "beat the AI 🎉",
+      "justNow": "just now",
+      "minutes_one": "{{count}} min ago",
+      "minutes_other": "{{count}} min ago",
+      "hours_one": "{{count}} hour ago",
+      "hours_other": "{{count}} hours ago",
+      "firstPick": "First pick! ⚡",
+      "picks_one": "in {{count}} pick",
+      "picks_other": "in {{count}} picks",
+      "pause": "Pause recent wins",
+      "resume": "Play recent wins"
     }
   },
   "profile": {

@@ -47,7 +47,25 @@
       "allAi": "ऑल-टाइम AI चैंपियन",
       "youAi": "आज AI के ख़िलाफ़ आपकी जीत",
       "aiWins_one": "AI के ख़िलाफ़ {{count}} जीत",
-      "aiWins_other": "AI के ख़िलाफ़ {{count}} जीत"
+      "aiWins_other": "AI के ख़िलाफ़ {{count}} जीत",
+      "everyone": "सभी",
+      "vsAi": "AI के ख़िलाफ़"
+    },
+    "wins": {
+      "title": "हाल की जीत",
+      "empty": "आज अभी तक कोई नहीं जीता। पहले बनिए!",
+      "beat": "ने {{opponent}} को हराया 🎉",
+      "beatAi": "ने AI को हराया 🎉",
+      "justNow": "अभी-अभी",
+      "minutes_one": "{{count}} मिनट पहले",
+      "minutes_other": "{{count}} मिनट पहले",
+      "hours_one": "{{count}} घंटा पहले",
+      "hours_other": "{{count}} घंटे पहले",
+      "firstPick": "पहली बार में! ⚡",
+      "picks_one": "{{count}} कोशिश में",
+      "picks_other": "{{count}} कोशिशों में",
+      "pause": "हाल की जीत रोकें",
+      "resume": "हाल की जीत चलाएँ"
     }
   },
   "profile": {

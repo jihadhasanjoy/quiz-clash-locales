@@ -47,7 +47,25 @@
       "allAi": "সর্বকালের AI চ্যাম্পিয়ন",
       "youAi": "আজ AI-এর বিপক্ষে আপনার জয়",
       "aiWins_one": "AI-এর বিপক্ষে {{count}}টি জয়",
-      "aiWins_other": "AI-এর বিপক্ষে {{count}}টি জয়"
+      "aiWins_other": "AI-এর বিপক্ষে {{count}}টি জয়",
+      "everyone": "সবাই",
+      "vsAi": "এআই-এর বিপক্ষে"
+    },
+    "wins": {
+      "title": "সাম্প্রতিক জয়",
+      "empty": "আজ এখনো কেউ জেতেনি। প্রথম হোন!",
+      "beat": "{{opponent}}-কে হারিয়েছে 🎉",
+      "beatAi": "এআই-কে হারিয়েছে 🎉",
+      "justNow": "এইমাত্র",
+      "minutes_one": "{{count}} মিনিট আগে",
+      "minutes_other": "{{count}} মিনিট আগে",
+      "hours_one": "{{count}} ঘণ্টা আগে",
+      "hours_other": "{{count}} ঘণ্টা আগে",
+      "firstPick": "প্রথম চেষ্টায়! ⚡",
+      "picks_one": "{{count}} চেষ্টায়",
+      "picks_other": "{{count}} চেষ্টায়",
+      "pause": "সাম্প্রতিক জয় থামান",
+      "resume": "সাম্প্রতিক জয় চালান"
     }
   },
   "profile": {
