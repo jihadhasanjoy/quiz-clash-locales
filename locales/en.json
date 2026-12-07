@@ -66,6 +66,10 @@
       "picks_other": "in {{count}} picks",
       "pause": "Pause recent wins",
       "resume": "Play recent wins"
+    },
+    "bubbles": {
+      "hide": "Hide bubbles",
+      "show": "Show bubbles"
     }
   },
   "profile": {

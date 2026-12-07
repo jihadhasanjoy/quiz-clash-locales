@@ -66,6 +66,10 @@
       "picks_other": "in {{count}} Versuchen",
       "pause": "Neueste Siege anhalten",
       "resume": "Neueste Siege abspielen"
+    },
+    "bubbles": {
+      "hide": "Blasen ausblenden",
+      "show": "Blasen anzeigen"
     }
   },
   "profile": {

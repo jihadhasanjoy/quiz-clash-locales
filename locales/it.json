@@ -66,6 +66,10 @@
       "picks_other": "in {{count}} tentativi",
       "pause": "Metti in pausa le vittorie",
       "resume": "Riproduci le vittorie"
+    },
+    "bubbles": {
+      "hide": "Nascondi le bolle",
+      "show": "Mostra le bolle"
     }
   },
   "profile": {
