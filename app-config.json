@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "adFreeTrialDays": 1,
+  "adFreeTrialDays": 10,
   "rewardedAdFreeHours": 2,
   "interstitial": {
     "enabled": true,
