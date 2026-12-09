@@ -183,7 +183,24 @@
     "medium": "Media",
     "react": "Invia una reazione",
     "reacted": "{{name}} ha reagito con {{emoji}}",
-    "reactedBy": "{{name}} ha reagito"
+    "reactedBy": "{{name}} ha reagito",
+    "secret": {
+      "title": "Il tuo segreto",
+      "show": "Mostra il segreto",
+      "hide": "Nascondi il segreto",
+      "hidden": "Nascosto",
+      "noPicks": "{{name}} non ha ancora tentato"
+    },
+    "extra": {
+      "title": "Nessuno l’ha trovato!",
+      "number_one": "Avete finito i tentativi. Un altro round con {{count}} tentativo in più a testa?",
+      "number_other": "Avete finito i tentativi. Un altro round con {{count}} tentativi in più a testa?",
+      "word_one": "Avete finito le possibilità. Un altro round con {{count}} errore in più a testa?",
+      "word_other": "Avete finito le possibilità. Un altro round con {{count}} errori in più a testa?",
+      "accept": "Un altro round",
+      "decline": "Chiudi in pareggio"
+    },
+    "over": "Partita finita!"
   },
   "number": {
     "range": "Possibile: da {{low}} a {{high}}",
@@ -197,7 +214,9 @@
       "TOO_HIGH": "{{value}} è troppo alto, scendi",
       "CORRECT": "{{value}} è giusto!"
     },
-    "myGuesses": "I tuoi tentativi"
+    "myGuesses": "I tuoi tentativi",
+    "triesLeft_one": "Ancora {{count}} tentativo",
+    "triesLeft_other": "Ancora {{count}} tentativi"
   },
   "secret": {
     "forPlayer": "{{name}}, scegli il tuo segreto",
@@ -284,7 +303,17 @@
     "firstHint": "Tocca una lettera per provarla",
     "typeSecret": "Scrivi la tua parola segreta",
     "mistakes": "{{used}}/{{max}} errori",
-    "figure": "Figura di gemme: {{used}} pezzi su {{max}}"
+    "figure": "Figura di gemme: {{used}} pezzi su {{max}}",
+    "missesLeft_one": "Ancora {{count}} errore",
+    "missesLeft_other": "Ancora {{count}} errori",
+    "hint": {
+      "title": "Usare un aiuto?",
+      "body": "Mostra una lettera nascosta della parola dell’avversario. Usa il tuo turno, ma non conta mai come errore.",
+      "use": "Mostra una lettera",
+      "button_one": "Aiuto · ne resta {{count}}",
+      "button_other": "Aiuto · ne restano {{count}}",
+      "none": "Nessun aiuto rimasto"
+    }
   },
   "onboarding": {
     "welcome": "Benvenuto in Quiz Clash",
