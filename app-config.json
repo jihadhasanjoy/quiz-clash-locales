@@ -13,8 +13,8 @@
   "android": {
     "minVersion": "1.0.0-1",
     "latestVersion": "1.0.0-15",
-    "storeUrl": "",
-    "storeUrlProd": "",
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.dropwise.quizclash",
+    "storeUrlProd": "https://play.google.com/store/apps/details?id=com.dropwise.quizclash",
     "storeUrlDev": "",
     "bannerUnit": "",
     "interstitialUnit": "",
