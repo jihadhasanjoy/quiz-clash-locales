@@ -199,7 +199,8 @@
       "word_other": "You both ran out of chances. Play one more round with {{count}} more misses each?",
       "accept": "One more round",
       "decline": "End as a draw"
-    }
+    },
+    "over": "Match over!"
   },
   "number": {
     "range": "Possible: {{low}} to {{high}}",
@@ -304,7 +305,15 @@
     "mistakes": "{{used}}/{{max}} mistakes",
     "figure": "Gem figure: {{used}} of {{max}} pieces placed",
     "missesLeft_one": "{{count}} miss left",
-    "missesLeft_other": "{{count}} misses left"
+    "missesLeft_other": "{{count}} misses left",
+    "hint": {
+      "title": "Use a hint?",
+      "body": "Reveals one hidden letter of your opponent's word. It uses your turn, but never counts as a miss.",
+      "use": "Reveal a letter",
+      "button_one": "Hint · {{count}} left",
+      "button_other": "Hint · {{count}} left",
+      "none": "No hints left"
+    }
   },
   "onboarding": {
     "welcome": "Welcome to Quiz Clash",

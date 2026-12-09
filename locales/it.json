@@ -199,7 +199,8 @@
       "word_other": "Avete finito le possibilità. Un altro round con {{count}} errori in più a testa?",
       "accept": "Un altro round",
       "decline": "Chiudi in pareggio"
-    }
+    },
+    "over": "Partita finita!"
   },
   "number": {
     "range": "Possibile: da {{low}} a {{high}}",
@@ -304,7 +305,15 @@
     "mistakes": "{{used}}/{{max}} errori",
     "figure": "Figura di gemme: {{used}} pezzi su {{max}}",
     "missesLeft_one": "Ancora {{count}} errore",
-    "missesLeft_other": "Ancora {{count}} errori"
+    "missesLeft_other": "Ancora {{count}} errori",
+    "hint": {
+      "title": "Usare un aiuto?",
+      "body": "Mostra una lettera nascosta della parola dell’avversario. Usa il tuo turno, ma non conta mai come errore.",
+      "use": "Mostra una lettera",
+      "button_one": "Aiuto · ne resta {{count}}",
+      "button_other": "Aiuto · ne restano {{count}}",
+      "none": "Nessun aiuto rimasto"
+    }
   },
   "onboarding": {
     "welcome": "Benvenuto in Quiz Clash",

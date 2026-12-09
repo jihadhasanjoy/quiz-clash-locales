@@ -199,7 +199,8 @@
       "word_other": "Ihr habt beide keine Chancen mehr. Noch eine Runde mit je {{count}} weiteren Fehlern?",
       "accept": "Noch eine Runde",
       "decline": "Als Unentschieden beenden"
-    }
+    },
+    "over": "Spiel vorbei!"
   },
   "number": {
     "range": "Möglich: {{low}} bis {{high}}",
@@ -304,7 +305,15 @@
     "mistakes": "{{used}}/{{max}} Fehler",
     "figure": "Edelsteinfigur: {{used}} von {{max}} Teilen gesetzt",
     "missesLeft_one": "Noch {{count}} Fehler frei",
-    "missesLeft_other": "Noch {{count}} Fehler frei"
+    "missesLeft_other": "Noch {{count}} Fehler frei",
+    "hint": {
+      "title": "Hinweis nutzen?",
+      "body": "Zeigt einen versteckten Buchstaben im Wort deines Gegners. Das kostet deinen Zug, zählt aber nie als Fehler.",
+      "use": "Buchstaben zeigen",
+      "button_one": "Hinweis · noch {{count}}",
+      "button_other": "Hinweis · noch {{count}}",
+      "none": "Keine Hinweise mehr"
+    }
   },
   "onboarding": {
     "welcome": "Willkommen bei Quiz Clash",
