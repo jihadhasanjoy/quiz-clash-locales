@@ -12,7 +12,7 @@
   },
   "android": {
     "minVersion": "1.0.0-1",
-    "latestVersion": "1.0.0-14",
+    "latestVersion": "1.0.0-15",
     "storeUrl": "",
     "storeUrlProd": "",
     "storeUrlDev": "",
