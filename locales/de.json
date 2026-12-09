@@ -183,7 +183,23 @@
     "medium": "Mittel",
     "react": "Reaktion senden",
     "reacted": "{{name}} hat mit {{emoji}} reagiert",
-    "reactedBy": "{{name}} hat reagiert"
+    "reactedBy": "{{name}} hat reagiert",
+    "secret": {
+      "title": "Dein Geheimnis",
+      "show": "Geheimnis zeigen",
+      "hide": "Geheimnis verbergen",
+      "hidden": "Verborgen",
+      "noPicks": "{{name}} hat noch nicht geraten"
+    },
+    "extra": {
+      "title": "Keiner hat es gefunden!",
+      "number_one": "Ihr habt beide keine Versuche mehr. Noch eine Runde mit je {{count}} weiteren Versuch?",
+      "number_other": "Ihr habt beide keine Versuche mehr. Noch eine Runde mit je {{count}} weiteren Versuchen?",
+      "word_one": "Ihr habt beide keine Chancen mehr. Noch eine Runde mit je {{count}} weiteren Fehler?",
+      "word_other": "Ihr habt beide keine Chancen mehr. Noch eine Runde mit je {{count}} weiteren Fehlern?",
+      "accept": "Noch eine Runde",
+      "decline": "Als Unentschieden beenden"
+    }
   },
   "number": {
     "range": "Möglich: {{low}} bis {{high}}",
@@ -197,7 +213,9 @@
       "TOO_HIGH": "{{value}} ist zu hoch, geh tiefer",
       "CORRECT": "{{value}} ist richtig!"
     },
-    "myGuesses": "Deine Tipps"
+    "myGuesses": "Deine Tipps",
+    "triesLeft_one": "Noch {{count}} Versuch",
+    "triesLeft_other": "Noch {{count}} Versuche"
   },
   "secret": {
     "forPlayer": "{{name}}, wähle dein Geheimnis",
@@ -284,7 +302,9 @@
     "firstHint": "Tippe auf einen Buchstaben zum Raten",
     "typeSecret": "Gib dein Geheimwort ein",
     "mistakes": "{{used}}/{{max}} Fehler",
-    "figure": "Edelsteinfigur: {{used}} von {{max}} Teilen gesetzt"
+    "figure": "Edelsteinfigur: {{used}} von {{max}} Teilen gesetzt",
+    "missesLeft_one": "Noch {{count}} Fehler frei",
+    "missesLeft_other": "Noch {{count}} Fehler frei"
   },
   "onboarding": {
     "welcome": "Willkommen bei Quiz Clash",

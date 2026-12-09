@@ -183,7 +183,23 @@
     "medium": "Medium",
     "react": "Send a reaction",
     "reacted": "{{name}} reacted {{emoji}}",
-    "reactedBy": "{{name}} reacted"
+    "reactedBy": "{{name}} reacted",
+    "secret": {
+      "title": "Your secret",
+      "show": "Show your secret",
+      "hide": "Hide your secret",
+      "hidden": "Hidden",
+      "noPicks": "{{name}} hasn't guessed yet"
+    },
+    "extra": {
+      "title": "Nobody found it!",
+      "number_one": "You both ran out of tries. Play one more round with {{count}} more try each?",
+      "number_other": "You both ran out of tries. Play one more round with {{count}} more tries each?",
+      "word_one": "You both ran out of chances. Play one more round with {{count}} more miss each?",
+      "word_other": "You both ran out of chances. Play one more round with {{count}} more misses each?",
+      "accept": "One more round",
+      "decline": "End as a draw"
+    }
   },
   "number": {
     "range": "Possible: {{low}} to {{high}}",
@@ -197,7 +213,9 @@
       "TOO_HIGH": "{{value}} is too high, go lower",
       "CORRECT": "{{value}} is correct!"
     },
-    "myGuesses": "Your guesses"
+    "myGuesses": "Your guesses",
+    "triesLeft_one": "{{count}} try left",
+    "triesLeft_other": "{{count}} tries left"
   },
   "secret": {
     "forPlayer": "{{name}}, choose your secret",
@@ -284,7 +302,9 @@
     "firstHint": "Tap a letter to guess",
     "typeSecret": "Type your secret word",
     "mistakes": "{{used}}/{{max}} mistakes",
-    "figure": "Gem figure: {{used}} of {{max}} pieces placed"
+    "figure": "Gem figure: {{used}} of {{max}} pieces placed",
+    "missesLeft_one": "{{count}} miss left",
+    "missesLeft_other": "{{count}} misses left"
   },
   "onboarding": {
     "welcome": "Welcome to Quiz Clash",
