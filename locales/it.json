@@ -200,7 +200,11 @@
       "accept": "Un altro round",
       "decline": "Chiudi in pareggio"
     },
-    "over": "Partita finita!"
+    "over": "Partita finita!",
+    "lastPick": {
+      "number": "{{name}} ha trovato il tuo numero! È il tuo ultimo tentativo: trova il suo ora per pareggiare.",
+      "word": "{{name}} ha trovato la tua parola! È il tuo ultimo tentativo: trova la sua ora per pareggiare."
+    }
   },
   "number": {
     "range": "Possibile: da {{low}} a {{high}}",

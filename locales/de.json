@@ -200,7 +200,11 @@
       "accept": "Noch eine Runde",
       "decline": "Als Unentschieden beenden"
     },
-    "over": "Spiel vorbei!"
+    "over": "Spiel vorbei!",
+    "lastPick": {
+      "number": "{{name}} hat deine Zahl gefunden! Das ist dein letzter Versuch: Finde jetzt die andere Zahl für ein Unentschieden.",
+      "word": "{{name}} hat dein Wort gefunden! Das ist dein letzter Versuch: Finde jetzt das andere Wort für ein Unentschieden."
+    }
   },
   "number": {
     "range": "Möglich: {{low}} bis {{high}}",
