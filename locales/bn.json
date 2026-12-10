@@ -177,6 +177,7 @@
     "opponentAway": "{{name}}-এর সংযোগ বিচ্ছিন্ন। {{seconds}} সে অপেক্ষা…",
     "opponentGone": "{{name}} ফিরে আসেনি। ম্যাচ শেষ করা হচ্ছে…",
     "offlineNoteFree": "অফলাইনে চলে।",
+    "nextMessage": "পরের বার্তা দেখান",
     "opponentPicks": "আপনার গোপন সংখ্যা/শব্দে {{name}}-এর অনুমান",
     "vsAi": "AI-এর সাথে খেলুন",
     "easy": "সহজ",
