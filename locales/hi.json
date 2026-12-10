@@ -177,6 +177,7 @@
     "opponentAway": "{{name}} का कनेक्शन टूट गया। {{seconds}} सेकंड इंतज़ार…",
     "opponentGone": "{{name}} वापस नहीं आए। मैच खत्म हो रहा है…",
     "offlineNoteFree": "ऑफ़लाइन चलता है।",
+    "nextMessage": "अगला संदेश दिखाएँ",
     "opponentPicks": "आपके सीक्रेट पर {{name}} के अनुमान",
     "vsAi": "AI से खेलें",
     "easy": "आसान",

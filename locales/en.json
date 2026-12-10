@@ -177,6 +177,7 @@
     "opponentAway": "{{name}} lost connection. Waiting {{seconds}} s…",
     "opponentGone": "{{name}} didn't come back. Ending the match…",
     "offlineNoteFree": "Works offline.",
+    "nextMessage": "Show the next message",
     "opponentPicks": "{{name}}'s picks on your secret",
     "vsAi": "Play vs AI",
     "easy": "Easy",
