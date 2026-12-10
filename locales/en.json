@@ -200,7 +200,11 @@
       "accept": "One more round",
       "decline": "End as a draw"
     },
-    "over": "Match over!"
+    "over": "Match over!",
+    "lastPick": {
+      "number": "{{name}} found your number! This is your last pick: find theirs now to draw.",
+      "word": "{{name}} found your word! This is your last pick: find theirs now to draw."
+    }
   },
   "number": {
     "range": "Possible: {{low}} to {{high}}",
